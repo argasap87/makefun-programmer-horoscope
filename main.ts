@@ -5,6 +5,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The gate: /output/entry.txt must be UTF-8 text of 1 to 159 characters,
+// not only white space. This line is 143 characters, one line, no newline.
 const ENTRY =
   "Venus enters your repository: a pull request you forgot in March will be reviewed, approved, and merged by someone who never read a line of it.";
 
